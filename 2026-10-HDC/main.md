@@ -1,7 +1,5 @@
 # Exploring the head direction circuit in *Danionella cerebrum*
 
-Manon's project overview, and a reanalysis (Nov 2026)
-
 ---
 
 ## To walk home, an ant must track its heading
@@ -9,17 +7,17 @@ Manon's project overview, and a reanalysis (Nov 2026)
 <img src="figures/seminar/ant.png" style="width:80%; height:auto; display:block; margin:30px auto;" />
 
 Note:
-- The desert ant forages on a winding path, then walks straight back to the nest
-- It sums its heading and distance at every step: path integration
-- This needs an internal compass, a heading signal kept by the brain itself
+- The ant leaves its nest (house) on a winding path (dashed), then walks straight back home
+- At every step it adds up which way it faces (θ) and how far it walks: this is called path integration
+- So it needs an internal compass: a signal in the brain that says which way it faces
 
 ---
 
 ## How does a brain keep an internal sense of direction, even in the dark?
 
 Note:
-- Ask aloud: how does a brain keep a sense of direction with no landmark in view?
-- The rest of the first part: what is known in rodents, flies and zebrafish, then Manon's work in *Danionella*
+- Ask aloud: how does a brain know which way it faces, even with no landmark in view?
+- First part: what is known in rats, flies and zebrafish, then Manon's experiments in a new fish, *Danionella*
 
 ---
 
@@ -37,9 +35,10 @@ Note:
 </div>
 
 Note:
-- Left: rat's path in a square arena (black); spikes of one CA1 cell (red) cluster in one place
-- Right: one postsubiculum cell fires ~100 Hz near 270°, and is silent elsewhere
-- It fires for that heading wherever the rat is, and keeps doing so in darkness
+- Recordings of single neurons in rats moving freely
+- Left: black line = the rat's path in a square box; red dots = where one hippocampus neuron fired. It fires in one place only: a place cell
+- Right: firing rate of one neuron against head direction. It fires (~100 spikes/s) only near 270°: a head direction cell
+- It fires for that direction anywhere in the box, and still in the dark: the brain keeps the heading itself
 
 ---
 
@@ -59,10 +58,10 @@ Note:
 </div>
 
 Note:
-- Each cell fires most at its **preferred direction**; in the brain the cells are not ordered by it
-- Placed on a ring by preferred direction, activity is one bump that moves as the animal turns
-- Local excitation and global inhibition hold the bump: it stays put with no input (memory) and moves with angular velocity input (path integration)
-- Found in rats, bats and *Drosophila*
+- Click through 5 steps. Each cell fires most at one heading, its **preferred direction**; in the brain, cells with close preferred directions are not neighbours
+- Placed on a circle by preferred direction, only cells near the current heading fire: a bump of activity that moves round as the animal turns
+- Model: each cell excites its ring neighbours and inhibits all the others, which keeps one single bump. This is a ring attractor
+- No input: the bump stays put, so heading is remembered. Head-turn signals push it round, so turns are added up
 
 ---
 
@@ -73,9 +72,9 @@ Note:
 Paper: Neural dynamics for landmark orientation and angular path integration | Seelig & Jayaraman, *Nature*, 2015
 
 Note:
-- Head-fixed fly walking on a ball in darkness; calcium imaging of E-PG neurons in the ellipsoid body
-- Point at the bump going round the ellipsoid body
-- Bump position (red) follows ball rotation (blue) with no visual cue; movie at 2× speed
+- A fly is held in place and walks on a floating ball, in the dark; a microscope films neurons that light up when active (calcium imaging)
+- Top: compass neurons (E-PG) in a ring-shaped brain region, the ellipsoid body. Point at the single bright spot going round
+- Graph: bump position (red) follows how much the fly turned on the ball (blue). No visual cue; movie at 2× speed, PVA = population vector average
 
 ---
 
@@ -95,10 +94,10 @@ Paper: Neural dynamics and architecture of the heading direction circuit in zebr
 </div>
 
 Note:
-- Top: GABAergic r1π neurons on the first two principal components form a ring; the same colours on the anatomy give a map
-- Bottom: ~100 neurons sorted by ring angle over 1000 s; the bump moves, network phase (green) follows
-- Electron microscopy: they project to the interpeduncular nucleus and inhibit each other
-- First vertebrate heading circuit with known wiring; same principles as the fly
+- Same kind of ring in zebrafish larvae, about one week old
+- Top left: each dot is one neuron, placed by its weights on the two main activity patterns (principal components). The neurons form a ring; colour = angle on the ring
+- Top right: same colours on the brain: the angle is laid out in space across both sides of the hindbrain. These neurons (r1π) are inhibitory
+- Bottom: ~100 neurons sorted by ring angle over 1000 s; the bright band (the bump) moves when the fish swims left or right
 
 ---
 
@@ -121,9 +120,10 @@ Note:
 Footnote: Schematic after Skaggs et al. (1995)
 
 Note:
-- Outer ring: head direction cells. Inner rings: rotation cells, driven by vestibular cells, shift the bump. Visual cells tie it to landmarks
-- The zebrafish circuit was found at 7–9 days post-fertilisation; nothing is known about how it matures
-- After ~2 weeks zebrafish are too opaque and too big for whole-brain imaging: we need another animal
+- Model schematic. Outer grey ring: head direction cells. Inner white rings: rotation cells, one ring for each turning direction
+- Vestibular cells (inner ear, sense head turns) drive the rotation cells, which push the bump left or right
+- Visual cells fire when a landmark is at a given angle and excite the head direction cells for that heading, pulling back a bump that drifted
+- Click: open questions. The zebrafish ring was found at 7–9 days; after ~2 weeks zebrafish are too opaque and big to image, so another fish is needed
 
 ---
 
@@ -135,8 +135,8 @@ Note:
 </div>
 
 Note:
-- Adult *Danionella cerebrum*, about 1 cm long
-- From the Irrawaddy river basin, Myanmar
+- *Danionella cerebrum*: a fish about 1 cm long as an adult, from rivers in Myanmar (Irrawaddy basin, right)
+- It stays small and almost transparent all its life, so its brain can be imaged through the skin, even in adults
 
 ---
 
@@ -161,9 +161,9 @@ Paper: Transparent *Danionella translucida* as a genetically tractable vertebrat
 </div>
 
 Note:
-- Left: *Danionella* (DT) and zebrafish (ZF) larvae, top and side views
-- Middle: GCaMP across the whole *Danionella* brain. Right: adult zebrafish for comparison
-- DT: the lab strain was formerly classified as *D. translucida*
+- Left: larvae of *Danionella* (DT) and zebrafish (ZF), from above and from the side: zebrafish already has dark pigment, *Danionella* is clear
+- Middle: a *Danionella* line where every neuron makes GCaMP, a protein that glows green when the neuron is active
+- Right: adult zebrafish, for comparison. DT: the lab strain used to be called *D. translucida*
 
 ---
 
@@ -174,9 +174,9 @@ Note:
 Footnote: Setup from Leonardo Demarchi's PhD: *Visuomotor control in Danionella cerebrum*
 
 Note:
-- Light-sheet imaging of the whole brain
-- A pattern is projected below the fish; a camera tracks the tail
-- Head held in agarose in a capillary, tail free; right: one raw slice, top view
+- Light-sheet microscope: a thin sheet of laser light lights one brain slice at a time, filmed by a camera. Moving the sheet: whole brain twice per second
+- The head is held in gel (agarose) in a glass tube; the tail is free and filmed, to see when the fish swims
+- A projector shows a pattern under the fish: its virtual world. Right: one raw brain slice, seen from above
 
 ---
 
@@ -185,9 +185,9 @@ Note:
 <img src="figures/seminar/preprocessing.png" style="width:94%; height:auto; display:block; margin:20px auto;" />
 
 Note:
-- Raw data: one slice of the brain at time t
-- Blob detection finds each neuron (~10⁴ per fish)
-- Each neuron's fluorescence is converted to ΔF/F, its relative change
+- Left: one raw slice of the brain at one moment
+- Middle: an algorithm finds each neuron as a bright blob and keeps its position (~10⁴ neurons per fish)
+- Right: brightness of one neuron over time, as ΔF/F: the change in fluorescence divided by its baseline. Peaks = moments the neuron was active
 
 ---
 
@@ -198,8 +198,9 @@ Note:
 **Fictive heading**: the angle of the projected scene
 
 Note:
-- In a new place the heading system anchors to what it sees: when a diver turns, the landmarks shift
-- The fish is fixed, so we turn the world instead: a projected pattern with landmarks
+- A diver finds the way by watching landmarks: when the diver turns, the scene shifts
+- The head direction system does the same in a new place: it locks onto what it sees
+- The fish cannot turn, so we turn the world instead: a projected pattern with landmarks. Its angle is the fictive heading
 
 ---
 
@@ -214,9 +215,9 @@ Note:
 **Open loop**: the fish's swims do not move the scene
 
 Note:
-- Grey trace: fictive heading over time
-- For each angle, a regressor is 1 when the scene sits at that angle (black, here 90°), 0 otherwise
-- Each neuron is correlated with each regressor
+- Click through. The pattern rotates by 90° left or right, then stays still for 10 s, again and again
+- Open loop: the fish's swims have no effect on the pattern. In closed loop (later), its swims turn the pattern, like a video game
+- Grey: fictive heading over time. For each angle, a signal is 1 when the scene is at that angle (black, here 90°), 0 otherwise; every neuron is correlated with it
 
 ---
 
@@ -225,9 +226,9 @@ Note:
 <img src="figures/seminar/traces_polar.png" style="width:92%; height:auto; display:block; margin:20px auto;" />
 
 Note:
-- Left: best-correlated neuron for 0°, 90°, 180° and 270°, with its regressor (black)
-- Right: their polar tuning curves, one preferred direction each, like rodent cells
-- But the eyes see the same image at each angle: a visual neuron would do this too
+- Left: for 0°, 90°, 180° and 270°, the neuron that best matches that angle's on/off signal (black). Its activity rises each time the scene sits at that angle
+- Right: same neurons as polar plots (distance from centre = activity, angle = heading). Each points one way, like a rat head direction cell
+- Caveat: at a given angle the eyes see the same image, so a purely visual neuron would also do this
 
 ---
 
@@ -247,9 +248,10 @@ $$\varphi_n = \arg \sum_t r_n(t)\ e^{i\theta(t)}$$
 </div>
 
 Note:
-- Left: one tuning curve, mean activity against heading
-- Each time point votes for its heading, weighted by how active the neuron is
-- Open point: headings the scene sits at longer weigh more; the tuning curve, $\arg \sum_\theta \bar r_n(\theta) e^{i\theta}$, would weigh every angle equally
+- Left: a tuning curve, the neuron's average activity at each heading; it peaks at one angle
+- Formula: write each heading as an arrow ($e^{i\theta}$), add the arrows over time weighted by the neuron's activity; the direction of the sum is the preferred direction
+- In words: the average heading while the neuron is active
+- Open point: headings shown longer count more; averaging the tuning curve, $\arg \sum_\theta \bar r_n(\theta) e^{i\theta}$, would count every angle once
 
 ---
 
@@ -260,9 +262,9 @@ $$\vec v(t) = \sum_n r_n(t)\ e^{i\varphi_n}$$
 <img src="figures/seminar/decoding.png" style="width:80%; height:auto; display:block; margin:10px auto;" />
 
 Note:
-- $\vec v(t)$: the **population vector**; its angle is the decoded heading. $\varphi_n$, the preferred direction
-- Left: each neuron votes for its preferred direction, weighted by its activity (blue); the sum is red
-- Right: decoded heading (red) follows the fictive heading (grey)
+- Now the reverse: read the heading from all neurons at once (decoding). Each neuron is an arrow toward its preferred direction, as long as its current activity
+- Left: these arrows at one moment (blue); their sum (red) is the **population vector**. Its direction is the decoded heading
+- Right: decoded heading (red) and real scene angle (grey) over time: they match
 
 ---
 
@@ -276,9 +278,9 @@ Note:
 </div>
 
 Note:
-- Protocol: black/white flashes, ±45° rotations with 20 s pauses, then darkness
-- Flashes find neurons driven by light level alone; they are removed
-- Purple: preferred directions fitted. Blue: tested on held-out data, from the green line
+- Top: new protocol. Black and white flashes, then 45° rotations with 20 s pauses, then darkness (no pattern)
+- The flashes find neurons that only respond to light level; these are removed
+- Bottom (click): preferred directions computed on the first part (purple, training), then used to decode the next part (blue, test) from the green line
 - Keep the dark part (grey) for later
 
 ---
@@ -288,9 +290,9 @@ Note:
 <img src="figures/seminar/dark_error.png" style="width:52%; height:auto; display:block; margin:20px auto;" />
 
 Note:
-- Mean absolute circular error on the test part. Blue: data; orange: shuffle (mean ± s.d.)
-- Chance ~90°, data 20–40°
-- Also found with simpler protocols (N = 15)
+- One column per fish. Y axis: average error between decoded and real angle on the test part, in degrees
+- Blue: real data, 20–40°. Orange: a control where the link between activity and heading is broken (shuffle), about 90°, a random guess
+- So heading is decoded in every fish. Also found with simpler protocols in 15 fish
 
 --
 
@@ -307,8 +309,9 @@ Note:
 </div>
 
 Note:
-- Only if asked. From Manon's second-year TAC
-- Same signature as the zebrafish r1π network (Petrucco 2023, Fig. 1): a circle in activity space
+- Only if asked. From Manon's thesis committee (TAC) report
+- Here the scene turns continuously. Left: activity summarised in two numbers (principal components); points coloured by scene angle form a ring
+- Same signature as the zebrafish ring (Petrucco 2023). Right: decoded angle follows the rotation
 
 ---
 
@@ -328,9 +331,10 @@ Note:
 </div>
 
 Note:
-- Decoded heading after dark onset, relative to the last heading seen; one line per fish (N = 7)
-- Stable, or a 180–200° jump. Visual neurons alone would give a meaningless angle here
-- Rodent head direction cells also drift in the dark. Come back to this in the reanalysis
+- One line per fish (7 fish). Y: decoded heading after the light goes off, minus the last heading seen; 0 = heading held
+- Expected for a heading memory: stay near 0 and drift slowly, as rat head direction cells do in the dark
+- Seen: some fish stay near 0, others jump by 180–200°. Click: the jump follows the last rotation before dark (red +90°, blue −90°)
+- A purely visual neuron would give a random angle in the dark. Back to this in the second part
 
 ---
 
@@ -339,8 +343,9 @@ Note:
 <img src="figures/seminar/dark_drift250.png" style="width:80%; height:auto; display:block; margin:16px auto;" />
 
 Note:
-- Same fish over 250 s
-- Hypothesis: the fish's own turns move the bump
+- Same fish, now over 250 s of darkness
+- Long flat stretches (heading held), broken by sudden steps
+- Hypothesis: the fish's own swims turn the bump, as in path integration. Next slide
 
 ---
 
@@ -349,9 +354,9 @@ Note:
 <img src="figures/seminar/dark_tail.png" style="height:480px; width:auto; display:block; margin:12px auto;" />
 
 Note:
-- Three fish after dark onset: tail turning strength (grey), decoded heading (colour)
-- Several steps line up with tail bouts: a hint of path integration
-- Not quantified yet
+- Three fish after the light goes off. Grey: tail movements (how strongly the fish turns); colour: decoded heading
+- Several steps in the heading happen together with tail movements: a hint that turns move the bump
+- Not measured yet: by eye only
 
 ---
 
@@ -367,8 +372,9 @@ Note:
 </div>
 
 Note:
-- In a ring attractor, a new environment rotates the whole ring: every preferred direction shifts by the same angle
-- The angles of a pattern are arbitrary; what matters is whether the population keeps its order
+- The ring of head direction cells: in a new environment the whole ring turns as one, so every preferred direction shifts by the same angle
+- The angle itself does not matter (a new pattern has no true north); what matters is that the neurons keep their order
+- Visual neurons respond to features of their own image, so they have no reason to shift together: this test separates the two
 
 ---
 
@@ -382,28 +388,28 @@ Note:
 </div>
 
 Note:
-- Flashes, rotations with pattern 1, black screen, rotations with pattern 2
-- Trained on pattern 2 (right); tested on pattern 1 (left) the decoder fails
-- Shifting the decoded angle by −78° realigns it (green)
+- Protocol (top): flashes, rotations with pattern 1, black screen, rotations with a different pattern 2
+- Decoder trained on pattern 2 (right, purple). Used on pattern 1 (left, blue) it fails: the angles do not match
+- Click: adding the same −78° to every decoded angle realigns it (green). One shift for the whole population, as a ring predicts
 
 ---
 
-## In two of three fish, most neurons shift alike
+## Single neurons shift by about the decoder's angle
 
 <div style="display:flex; align-items:center; justify-content:center; gap:40px; margin-top:16px;">
   <img src="figures/seminar/remap_hist2.png" style="width:58%; height:auto;" />
   <div style="width:36%;">
 
-- Fish 1: −69.6° per neuron, −78° for the population
-- ~50 cells in both scenes (N = 3)
+- Fish 1: mean shift −70°, close to the −78° that realigns the decoder
+- Seen in 2 of 3 fish, ~50 cells each
 
   </div>
 </div>
 
 Note:
-- Histogram of each neuron's shift in preferred direction between the two patterns
-- Fish 1: −69.6° ± 73.3°; fish 2: −175.2° ± 78.2°, its peak at ±180° wraps around
-- Outliers make the spread large; this could be used to remove neurons outside the circuit
+- Each neuron tuned in both scenes: preferred direction with pattern 2 minus with pattern 1. One histogram colour per fish
+- Fish 1 (blue): neurons cluster near −70°, close to the decoder's −78°. Two numbers: average of single neurons vs one shift for the whole decoder
+- Fish 2: peak at ±180° (both ends of the axis are the same angle). Spread is large (R = 0.44; 1 = all identical, 0 = random): outliers may lie outside the circuit
 
 ---
 
@@ -424,8 +430,9 @@ Note:
 </div>
 
 Note:
-- Density of angle-correlated neurons across fish, registered to a common brain
-- Zebrafish r1π neurons are GABAergic, in ventral rhombomere 1 (Petrucco 2023): are ours inhibitory too?
+- Where angle-tuned neurons are, pooled over ~21 fish after aligning all brains to a common one; warm colours = many neurons
+- About 50 per fish, in the cerebellum, more to the top (dorsal) than the zebrafish ring
+- Click: zebrafish ring neurons are inhibitory (they release GABA). Are ours?
 
 ---
 
@@ -434,8 +441,8 @@ Note:
 <img src="figures/seminar/huc_gad1b.jpg" style="width:80%; height:auto; display:block; margin:16px auto;" />
 
 Note:
-- HuC: all neurons. gad1b: inhibitory (GABAergic) neurons, the line used in the zebrafish study
-- Next: image the gad1b line with the same protocol
+- Genetic lines: HuC labels all neurons; gad1b labels only inhibitory (GABA-releasing) neurons, as in the zebrafish study
+- Next: image the gad1b line with the same protocol, to see whether the tuned neurons are inhibitory
 
 --
 
@@ -449,53 +456,24 @@ Note:
 - Strong ventral activity; left and right rotation neurons found (N = 2)
 
 Note:
-- Only if asked. From Manon's second-year TAC
-- Right: neurons correlated with leftward (red) and rightward (green) rotations of the pattern
+- Only if asked. From Manon's thesis committee report; two fish of the gad1b line
+- Right: neurons correlated with leftward (red) and rightward (green) rotations of the pattern. No angle-tuned neurons so far
 
 ---
 
-<!-- .slide: data-background-color="#000000" -->
+## Results summary
 
-# <span style="color:#fff;">Reanalysis</span>
-
-<p style="color:#ccc; font-size:0.6em;">Whole-brain spikes, cross-validated decoders, RBMs · Oct–Nov 2026</p>
-
----
-
-## Do these recordings show a head direction network?
-
-*Manon's results*
-
-1. Single neurons are tuned to the fictive heading
-2. The decoded heading is held in the dark for minutes
-3. In a new environment, all tuned cells shift together
-
-Re-tested here: 1 and 2. Remapping: not yet.
+1. Single neurons fire most at one fictive heading
+2. In the dark, the decoded heading holds for minutes
+3. In a new scene, preferred directions shift together
 
 Note:
-- Same data as Manon's slides plus her newest recording (Oct 2026), reanalysed Oct–Nov 2026
-- A head direction network should be tuned to heading itself, not to the image, and hold its heading in the dark
-- Short answer, given at the end: neither holds up yet
-
----
-
-## We infer spikes and remove swim activity
-
-- **Deconvolution**: we infer when each neuron spikes from its slow calcium signal
-- During a swim bout up to half the brain fires at once
-- So we first remove the activity explained by the tail, turning and the global level
-
-Footnote: Four recordings, 33,000 to 56,000 neurons each
-
-Note:
-- Slow indicator: rise 1.2–1.5 s, decay 3.7–5.3 s; neurons active in ~4–6% of volumes
-- Tail vigour correlates with 42–63% of neurons
-- In closed loop heading only changes when the fish swims, so any swim neuron can look heading-tuned
-- Every heading analysis below uses this cleaned activity
+- Results 1 and 2 so far; remapping (3) not yet
+- From her notebooks, then step by step from the raw activity. Four recordings: three from the first part, plus her newest, designed for darkness
 
 --
 
-## The four recordings reanalysed
+## The analyses use four recordings
 
 | Recording | Neurons | What the fish saw |
 |---|---|---|
@@ -505,45 +483,56 @@ Note:
 | 2026-10-09 run_04 | 42,781 | open loop, 2 dark blocks |
 
 Note:
-- Only if asked. All four have visual flow; run_03 and run_04 start with flashes
-- run_04 is Manon's newest run, designed for the darkness question: the hidden scene keeps rotating while the screen is off
-- ΔF/F from Leonardo's pipeline; blind sparse deconvolution as in LightsheetPreprocessing
-- Regressed out: tail vigour, turning, global activity and flow
+- Only if asked. Run names = recording date and run number. Closed loop: the fish's swims turn the scene; open loop: the program turns it
+- All four show a moving pattern; run_03 and run_04 start with flashes. In run_04's dark blocks, the hidden scene keeps turning
+- ΔF/F from Leonardo's pipeline; spikes estimated with blind sparse deconvolution
 
 ---
 
-## Selecting on test data flatters the decoder
-
-| Population vector, open loop | Median error |
-|---|---|
-| Neurons chosen on all the data | 18° |
-| Neurons chosen on training data only | 51° |
-| Chance | ~90° |
-
-**Cross-validation**: we choose and fit on one part of the recording and test on another.
+<video data-autoplay loop muted data-src="figures/reanalysis/movie_run_03.mp4" style="max-height:620px; width:auto; display:block; margin:6px auto;"></video>
 
 Note:
-- Choosing ~50 of 10⁴ neurons on the decoded data flatters the decoder; my first estimate fell in the same trap as Manon's notebook
-- 5 contiguous folds: each block decoded with neurons and preferred directions fitted on the other four
-- Chance: score against the heading shifted in time (200 shifts)
-- Manon's shuffle test averages tuning with the unshifted heading, so every shuffle is identical and the test cannot reject anything
+- Open-loop recording from the first part, played about 5× faster. Top left: the brain from above and from the side; red dots = neurons firing now
+- Middle: the scene under the fish, redrawn from the projector log. Right: scene angle (black) and angle decoded from the brain (orange)
+- Bottom, from top: scene angle vs decoded angle, tail movements, fraction of neurons active. Yellow = flashes, grey = dark
+- Point at the bottom trace: it jumps every time the tail moves. This swim activity is removed before decoding (backup if asked)
 
 ---
 
-## Heading decodes well in open loop only
+## A Bayesian decoder reaches 8° in open loop
 
-| Recording | Best decoder, median error |
-|---|---|
-| Open loop: the program turns the scene | 8° |
-| Closed loop, no landmark | 62° |
-| Closed loop, landmarks | 60° |
+<div style="display:flex; align-items:center; justify-content:center; gap:24px; margin-top:10px;">
+  <img src="figures/reanalysis/pv_vs_bayes.svg" style="width:54%; height:auto;" />
+  <div style="width:43%; text-align:left;">
 
-Chance is about 90°.
+**Bayesian decoder**: the heading that best explains the activity
+
+$$\begin{aligned} \mathbf r(t) &= \mathbf f(\theta) + \boldsymbol\varepsilon, \quad \boldsymbol\varepsilon \sim \mathcal N(0, \Sigma) \\\\ \hat\theta(t) &= \arg\max_\theta P\big(\mathbf r(t) \mid \theta\big) \end{aligned}$$
+
+- $\mathbf r(t)$: activity of the 300 most tuned neurons
+- $\mathbf f(\theta)$: their tuning curves at heading $\theta$
+- $\Sigma$: how they fluctuate together
+
+  </div>
+</div>
 
 Note:
-- Open loop, 8°: a Bayesian decoder, tuning curves of 300 neurons plus their noise covariance, so shared fluctuations are not read as heading
-- Closed loop: the fish holds a few headings for minutes, so each test block holds headings barely seen in training
-- From here on, the open-loop recording is our main example
+- Say first: both decoders are trained on one part of the recording and tested on the rest. Picking neurons on the tested part makes errors look smaller
+- Model: activity = tuning curves + Gaussian noise; Σ says which neurons fluctuate together, so a shared rise (a swim) counts once
+- Inference: try all 72 headings in 5° steps, keep the one under which the activity is most likely
+- Open loop: population vector 51°, Bayesian 8°. Closed loop stays at 60–80°: the fish holds a few headings for minutes. From here on, the open-loop fish
+
+--
+
+## Decoding errors rise to 50–80° on held-out data
+
+<img src="figures/reanalysis/pv_errors.svg" style="width:80%; height:auto; display:block; margin:10px auto;" />
+
+Note:
+- Only if asked. Population vector of the first part, on the 500 neurons that follow heading best. Y: median error between decoded and real angle; dashed line: chance (90°, a random guess)
+- Grey: neurons picked on all the data, including the part decoded. Neurons that follow heading there by chance get picked, so the error looks small
+- Blue: neurons and preferred directions fitted on training data only (5 parts, each decoded from the other 4: cross-validation). Error rises 2–3×; open loop 18° to 51°
+- Say aloud: Manon's current notebook picks neurons on all the data; her earlier prediction notebook held out the test part
 
 --
 
@@ -551,31 +540,41 @@ Note:
 
 | Median error | No landmark | Landmarks | Open loop |
 |---|---|---|---|
-| Population vector, chosen on all data | 25° | 41° | 18° |
+| Population vector, picked on all data | 25° | 41° | 18° |
 | Population vector, cross-validated | 62° | 83° | 51° |
 | Balanced population vector | 75° | 60° | 28° |
 | Bayesian, noise covariance | 84° | 74° | 8° |
 
 Note:
-- Only if asked. No landmark = run_23, landmarks = run_24 (closed loop), open loop = run_03; chance ~90° everywhere
-- Balanced population vector (Manon's idea): 2-harmonic tuning, same number of neurons per 45° sector. Makes run_24 significant (p = 0.005)
-- These closed-loop runs cannot tell decoders apart
+- Only if asked. All cross-validated except the first row. Chance ~90° everywhere
+- Balanced population vector (Manon's choice of neurons): same number of neurons in each 45° sector, so no direction dominates; it does best in run_24 (60°, p = 0.005)
+- To discuss with Manon: in the notebook's shuffle test, tuning is averaged with the unshifted heading, so every shuffle comes out the same
+
+--
+
+## A swim bout activates up to a third of neurons
+
+<img src="figures/reanalysis/swim_run_23.svg" style="width:86%; height:auto; display:block; margin:10px auto;" />
+
+Removed before any heading analysis: activity explained by the tail and by the whole brain
+
+Note:
+- Only if asked. Closed loop, no landmark. Top: % of all neurons active at each moment (~5% at rest). Bottom: tail movement. Every swim bout lights up 15–30% of the brain
+- Tail movement correlates with 42–63% of neurons, depending on the recording
+- Problem: in closed loop heading changes only when the fish swims, so any neuron that fires during swims looks tuned to heading
+- Fix: for each neuron, the part explained by tail, turning and whole-brain activity is subtracted; what remains is used from here on
 
 ---
 
-## Heading is read only while the scene is on
+## Heading is read only while the scene is visible
 
-| Open-loop recording | Median error |
-|---|---|
-| Scene still, between rotations | 4° |
-| Scene rotating | 10° |
-| Plain white or black flashes | 84° |
-| Dark | 99° |
+<img src="figures/reanalysis/run03_timeline.svg" style="width:96%; height:auto; display:block; margin:16px auto;" />
 
 Note:
-- Between rotations the scene sits at one of four angles; telling four images apart is easy for a visual system
-- A neuron tuned to "the bright sector is on my left" looks exactly like a heading neuron while the scene is on
-- Only flashes and darkness tell the two apart
+- Open-loop fish, Bayesian decoder. Black: scene angle; red: decoded angle. Yellow: plain white or black flashes; grey: dark
+- Scene on: red sits on black (error 4° when still, 10° while turning). Flashes and dark: red is scattered (84°, 99°: chance)
+- Between rotations the scene sits at one of four angles: four images, easy to tell apart for purely visual neurons
+- So while the scene is on, heading and image cannot be told apart; only flashes and darkness can
 
 --
 
@@ -584,193 +583,147 @@ Note:
 <img src="figures/reanalysis/bayes_neurons_run_03.png" style="height:470px; width:auto; display:block; margin:6px auto;" />
 
 Note:
-- Only if asked. The 300 neurons of the Bayesian decoder, coloured by preferred heading
-- A dense cluster at the lateral edge (x ≈ 440, y ≈ 350 µm) all prefers ~120°
-- Visual neurons, or projector light leaking at the tissue edge? To check on the raw images
+- Only if asked. The 300 neurons used by the Bayesian decoder, from above (left) and from the side (right); colour = preferred heading
+- A tight cluster at the edge of the brain (x ≈ 440, y ≈ 350 µm) all prefer ~120°
+- Real visual neurons, or projector light leaking at the tissue edge? To check on the raw images
 
 ---
 
-## Tuning curves repeat with the image's symmetry
+## Tuned neurons peak three times per turn
 
-<img src="figures/reanalysis/mi_run_24_neurons.png" style="width:96%; height:auto; display:block; margin:10px auto;" />
+<img src="figures/reanalysis/mi_run_24_neurons.png" style="width:96%; height:auto; display:block; margin:30px auto;" />
 
-Landmark image with 3 openings, 120° apart: most tuned neurons fire 3 times per turn.
+The landmark image has three openings, 120° apart
 
 Note:
-- Closed loop with landmarks: the 6 most informative neurons, mean activity against heading
-- A heading cell has one peak; 3 peaks 120° apart is the 3rd harmonic, dominant in 72% of informative neurons
-- Open loop, image with 2 opposite sectors: 2nd harmonic dominant in 55%
-- Newest recording, a larger image only partly visible: 1st harmonic dominates (48%)
+- Closed loop with landmarks. Each panel: one of the 6 neurons that tell most about heading; their activity (y) against heading, 0–360° (x)
+- A head direction cell has one peak. These have three, one per opening of the image: 72% of informative neurons
+- Open loop, image with two opposite sectors: two peaks (55%). So the tuned neurons behave like visual neurons
+- Next: darkness, where vision is gone
 
 --
 
-## How informative neurons were picked
+## Informative neurons were picked by mutual information
 
 - Mutual information between activity and heading
 - Bias corrected with 200 time-shifted headings
 - False discovery rate 5%
 
 Note:
-- Only if asked. 4 activity levels × 12 angle bins; gamma-fitted null, Benjamini–Hochberg
-- Informative: 1.9% (run_23), 0.4% (run_24), 2.0% (run_03), 14% (run_04); best 0.2–0.6 bits
-
----
-
-## So far, the tuned neurons look visual
-
-- Heading is read only while the scene is visible
-- Tuning curves have one peak per bright part of the image
-
-Note:
-- Claim 1, heading-tuned neurons, is better explained by visual responses
-- A small heading network could still hide among them; darkness is the test
-- Next: what happens in the dark?
+- Only if asked. Mutual information: how much knowing the heading tells about a neuron's activity, in bits (0 = nothing)
+- Activity in 4 levels, heading in 12 bins. Small samples inflate it, so the value for time-shifted headings is subtracted; false discoveries kept under 5%
+- Informative: 0.4–2% of neurons, 14% in the newest recording; best 0.2–0.6 bits. Newest recording (larger image): one peak dominates (48%)
 
 --
 
-## No ring is found without using the heading
+## Principal components show no ring
 
 <div style="display:flex; align-items:center; justify-content:center; gap:30px; margin-top:16px;">
   <img src="figures/reanalysis/ring_run_23.png" style="width:62%; height:auto;" />
   <div style="width:32%;">
 
 - A heading network makes two principal components trace a circle
-- Only one recording passes, and it shows a blob
+- One recording passes, with a blob
 
   </div>
 </div>
 
 Note:
-- Only if asked. Test from Petrucco et al. (2023); it does not use heading to pick neurons, so it avoids the selection problem
-- PCA of the whole brain and of 41–48 tiles; every pair of the first 6 components; p-value corrected for the whole search
-- run_23 passes (p = 0.005) with a blob and a slow trend; run_24 p = 0.85, run_03 p = 0.80
-- A heading network could be too small to dominate the components of its tile
+- Only if asked. Test from Petrucco 2023: principal components are the main patterns of joint activity; in a heading network two of them trace a circle
+- It does not use heading to pick neurons, so the choice of neurons cannot bias it. Run on the whole brain and on 41–48 regions, every pair of the first 6 components
+- Only run_23 passes (p = 0.005), and it shows a blob, not a ring; run_24 p = 0.85, run_03 p = 0.80
 
 ---
 
-## In the dark, the hidden scene keeps turning
+## In the dark, the decoded angle stays near 0°
 
-- Lit: the program turns the scene back and forth
-- Dark, 80 s: screen off, the scene turns in hidden steps
-- Light back on
-
-A heading memory would hold the last angle, follow the hidden steps, or follow the turns.
+<img src="figures/reanalysis/run04_dark.svg" style="width:96%; height:auto; display:block; margin:16px auto;" />
 
 Note:
-- Manon's newest recording (Oct 2026), designed for this question: flashes, rotations, 2 dark blocks with light after
-- Hidden rotation: 4 × 45° in block 1, 4 × 67.5° in block 2
-- Decoders trained on lit volumes only, each dark block left out with 120 s of light on each side
+- Manon's newest recording, its two dark blocks. Black: scene angle; it keeps turning in steps while hidden (grey, 80 s). Red: Bayesian decoder trained in the light only
+- Ask aloud: a heading memory would hold the last angle, or follow the hidden turns. Instead red sits near 0° in both blocks
+- Not related to the fish's own turns either (r = −0.22, p = 0.27). The balanced population vector does the same
+- After the light returns, 20–60 s before red follows black again
 
 ---
 
-## In the dark, the decoder follows none of them
+## The whole brain changes state in the dark
 
-<img src="figures/reanalysis/dark_run_04.png" style="width:92%; height:auto; display:block; margin:4px auto;" />
+<img src="figures/reanalysis/rbm_dark_run_04.svg" style="width:92%; height:auto; display:block; margin:4px auto;" />
+
+RBM: 100 groups of neurons that fire together; 45 change in the dark
 
 Note:
-- Black: scene angle. Red: Bayesian decoder; blue: balanced population vector; green: cumulative tail turning. Grey: dark
-- In light, 9° / 5° error. In the dark the angle sits near 0°: 174° from the last angle in block 2, 62–94° from the hidden rotation
-- Not related to the fish's turns (r = −0.22, p = 0.27)
-- After light-on, 20–60 s to lock on again, long for a visual response
+- An RBM learns groups of neurons that tend to fire together, without being told the heading. Here 100 groups for 42,781 neurons
+- Top: the 45 groups that change in the dark, alike in both blocks: 19 more active, 26 less (red above average, blue below). 21 also follow the scene angle
+- Middle: angle read from the 43 angle-tuned groups. Bottom: how much their pattern looks like any of 12 lit patterns (one per 30°): high in light, low in dark
+- So in the dark the brain is in a state unlike any lit heading; recovery takes 20–60 s. Next: what this shared change does to a population vector
 
----
+--
 
-## Quiet neurons push the vector to a fixed angle
+## Light-off neurons lie near the tuned neurons
 
-<img src="figures/reanalysis/pv_artifact.svg" style="width:72%; height:auto; display:block; margin:10px auto;" />
+<img src="figures/reanalysis/unit_maps_run_04.png" style="height:470px; width:auto; display:block; margin:6px auto;" />
 
 Note:
-- The selected neurons' preferred directions are uneven: more of them point near 36°
-- In the dark they all lose their visual input together; the vector loses most where most votes were, so it swings to the opposite side
-- The same angle whatever the last heading. Arrows are made up; 36° is the open-loop value
+- Only if asked. Columns: three groups that change in the dark, one angle-tuned group (right). Rows: each group's 500 main neurons from above, from the side, then its activity (grey = dark)
+- Left group: burst when the light goes off, then stays high. Next two: burst only, back to normal in 10–40 s
+- All in the same front (rostral) region as the tuned neurons. Atlas work started: it may be the optic tectum, a visual area; to confirm
 
 ---
 
-## This predicts −144°; the decoders read −133°
+## Quieter neurons flip the vector to one side
+
+<img src="figures/reanalysis/pv_artifact.svg" style="width:80%; height:auto; display:block; margin:10px auto;" />
+
+Note:
+- Schematic with made-up arrows; 36° is the real value in the open-loop fish
+- Activity is measured relative to each neuron's average, so firing less than usual counts as a vote for the opposite side
+- In the dark every selected neuron fires a bit less, so the vector swings away from the crowded side: a fixed angle, whatever the last heading
+- Question for Manon: could the plateaus in the dark (first part) come from this? Her own notebook shows her neurons dropping in the dark
+
+--
+
+## This predicts −144°; the decoders give −133°
 
 $$\vec v(t) = \sum_n r_n(t)\ e^{i\varphi_n}$$
 
 - $\vec v(t)$: population vector at time $t$
-- $r_n(t)$: activity of neuron $n$
+- $r_n(t)$: activity of neuron $n$, relative to its average
 - $\varphi_n$: preferred direction of neuron $n$
 
 If every $r_n$ drops by the same amount, $\vec v$ moves along $-\sum_n e^{i\varphi_n}$, here −144°.
 
 Note:
-- Open-loop recording: last lit heading 90°, then dark; nothing rotates afterwards
-- Every decoder trained in the light lands between −108° and −150°
-- Manon's selected neurons drop in the dark too: the plateaus on her dark slides are likely this artifact, not memory
+- Only if asked. Same formula as in the first part. If all activities drop by the same amount, the vector moves by minus the sum of unit arrows: opposite to 36°, so −144°
+- Open-loop fish: last heading in the light 90°, then dark. The population vector reads −133°; every decoder lands between −108° and −150°
+- Manon's selected neurons also drop in the dark, so this may explain the plateaus of the first part; to look at together
 
 --
 
-## The Bayesian decoder falls for it too
+## The Bayesian decoder lands there too
 
-- Selected neurons drop in the dark: z from +0.06 to −0.18
+- Picked neurons drop in the dark: z from +0.06 to −0.18
 - The shared drop is 1.5× larger than everything else
-- Bayesian decoder: −130 to −150°, fully confident
+- Bayesian decoder: −130 to −150°
 
 Note:
-- Only if asked. Open-loop recording (run_03), 772–1032 s
-- Uneven preferred directions: $\sum_n e^{i\varphi_n}$ points to 36°, resultant 0.29
-- The Bayesian decoder models shared fluctuations, but its tuning curves are visual responses, read in neurons that lost their input
+- Only if asked. Open-loop recording (run_03), dark period 772–1032 s
+- z-score = activity in standard deviations from its mean. This shared drop is 1.5× larger than all other changes
+- The Bayesian decoder models shared fluctuations, but its tuning curves are image responses; read in neurons without input, it lands at −130 to −150°
 
 ---
 
-## The brain enters one fixed state in the dark
+## Darkness during closed loop?
 
-<div style="display:flex; align-items:center; justify-content:center; gap:30px; margin-top:8px;">
-  <img src="figures/reanalysis/hidden_dark_run_04.png" style="height:440px; width:auto;" />
-  <div style="width:36%;">
-
-- A restricted Boltzmann machine (**RBM**) compresses 42,781 neurons into 100 groups that fire together
-- Dark: 45 groups change level, the same way in both blocks
-
-  </div>
-</div>
-
-Note:
-- Top: activity of each group (hidden unit). Above the dashed line the 45 that change in the dark (19 up, 26 down); below, 43 angle-tuned units by preferred angle
-- Middle and bottom: angle read from tuned units by template matching; match 0.55 in light, 0.1–0.25 in the dark
-- The dark state is no heading; recovery after light-on takes 20–60 s, as for the decoders
-
---
-
-## How the RBM was trained
-
-- Binary neurons, 100 hidden units
-- L1 penalty 0.02, 200,000 updates
-- Fit better than any earlier recording
-
-Note:
-- Only if asked. Babel recipe. L4 = 0.26 here; Babel spontaneous 04-15 Run01: 0.68; run_24: 0.89, run_03: 0.98; run_23 blew up
-- Templates per 30° from lit volumes, dark ± 130 s left out
-
----
-
-## Light-off neurons sit among the angle neurons
-
-<img src="figures/reanalysis/unit_maps_run_04.png" style="height:470px; width:auto; display:block; margin:6px auto;" />
-
-Note:
-- Three groups that change in the dark (37, 58, 15), one angle-tuned group (81). Rows: top and side view of the 500 strongest-weight neurons, mean activity (grey = dark)
-- 37: burst at light-off then sustained firing; 58 and 15: burst only, back to baseline in 10–40 s
-- Light-off neurons (> 3 SD in the first 10 s of dark): 28% of rostral neurons; 67–97% of these groups' top neurons, 14% for group 81
-- Not registered to an atlas: which area needs Manon's anatomy
-
----
-
-## The decisive test is darkness during closed loop
-
-- Closed loop with a dark block: the fish's own turns change its heading
+- Closed loop, then dark: does the bump follow the fish's turns?
 - Rotate the landmark against the background texture
-- Run the dark test on Manon's six other dark recordings
-- Register to a reference brain; then development from 7 days
 
 Note:
-- A network too small or weak for these analyses is not excluded; closed loop in the dark is the strongest test
-- Other dark runs: 2025-03-19 run_03, 2025-04-08 run_02, 2025-04-15 run_02, 2025-04-17 run_01, 2024-11-21 run_06, 2026-04-16 run_01
-- Also: open-loop edge cluster on raw images, the slow recovery after the dark, run_23 RBM with parallel tempering
-- Skip if short on time; the conclusions name the main test
+- In the dark the fish sees nothing either way; closed loop first teaches it that its turns move the scene, so a heading network should keep adding them up
+- The turn test was already done on open-loop dark blocks (run_04: no relation, r = −0.22); closed loop first is what's new
+- Rotating the landmark against the background tells whether neurons follow the landmark or the rest of the scene
+- Ask Manon whether any of her six other dark recordings were in closed loop (2025-03-19, 2025-04-08, 2025-04-15, 2025-04-17, 2024-11-21, 2026-04-16)
 
 --
 
@@ -784,22 +737,32 @@ Note:
 - Suspect: lateral infrared light. Next: behaviour-only rig
 
 Note:
-- Only if asked. From Manon's second-year TAC
-- Blue: fish orientation in VR; orange: target set by the visual flow. Left follows the target, right swims in short bursts
-- ~50% of larvae swim continuously, but only 3/39 follow the visual flow
+- Only if asked. From Manon's thesis committee report. Closed loop needs fish that steer the scene
+- Blue: fish orientation in the virtual world; orange: target direction set by the moving pattern. Left: follows the target; right: short bursts only
+- About half the larvae swim continuously, but only 3 of 39 follow the pattern. Suspected cause: infrared light from the side
 
 ---
 
 ## Conclusions
 
-*No head direction network found yet*
+<div style="width:72%; margin:0 auto; text-align:left;">
 
-- Heading is read only while the scene is visible
-- Tuning follows the shape of the image
-- In the dark, a fixed decoded angle comes from the decoder, not from memory
-- Remapping: not re-tested yet
+<!-- *Manon's project* -->
+
+- Cerebellar neurons follow the scene's angle
+- Decoded heading holds in the dark
+- New scene: neurons shift together
+
+*First look*
+
+- Signal only with the scene visible
+- Dark plateaus may come from the decoder
+<!-- - Next: closed loop, then dark -->
+
+</div>
 
 Note:
-- Back to the opening question: in these recordings, nothing yet keeps a sense of direction in the dark
-- Claims 1 and 2 are better explained by visual neurons and a decoder artifact
-- A small or weak network is not excluded; next test: closed loop with darkness
+- Back to the question: how does a brain keep a sense of direction in the dark? Manon looks for a heading circuit in *Danionella*, imaging its whole brain
+- Manon's results: ~50 neurons per fish tuned to the scene's angle, a decoded heading that holds in the dark, a common shift in a new scene
+- First look at the data: the signal follows what the fish sees, and the dark plateaus may come from the decoder. To discuss together
+- Next: closed loop, then dark; the gad1b line will tell whether the neurons are inhibitory

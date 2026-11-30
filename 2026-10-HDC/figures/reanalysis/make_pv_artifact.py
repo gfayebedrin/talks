@@ -8,7 +8,7 @@ import math, os
 
 INK, MUTED, ACC, BLUE = "#272d31", "#69737a", "#9b4426", "#2e6da4"
 FONT = 'font-family="Inter, Century Gothic, sans-serif"'
-W, H, CX, CY, R = 900, 520, 300, 270, 190
+W, H, CX, CY, R = 1000, 520, 300, 270, 190
 
 raw = [-150, -100, -40, 0, 15, 30, 45, 60, 80, 110, 160, 200]
 sx = sum(math.cos(math.radians(a)) for a in raw)
@@ -38,15 +38,15 @@ def text(x, y, s, size=24, color=INK, weight=400, anchor="start"):
     o.append(f'<text x="{x}" y="{y}" font-size="{size}" fill="{color}" font-weight="{weight}" text-anchor="{anchor}" {FONT}>{s}</text>')
 
 lx = 540
-text(lx, 70, "grey: preferred direction", 24, MUTED)
-text(lx, 100, "of each selected neuron", 24, MUTED)
-text(lx, 170, "sum of all preferred", 26, ACC, 600)
-text(lx, 202, "directions: 36°", 26, ACC, 600)
-text(lx, 300, "all neurons drop together:", 26, BLUE, 600)
-text(lx, 332, "the vector moves the", 26, BLUE, 600)
-text(lx, 364, "opposite way, to −144°", 26, BLUE, 600)
-text(lx, 440, "same direction whatever", 24, MUTED)
-text(lx, 470, "the heading was", 24, MUTED)
+text(lx, 70, "grey: the selected neurons, each", 24, MUTED)
+text(lx, 100, "drawn at its preferred direction", 24, MUTED)
+text(lx, 170, "more of them point this way,", 26, ACC, 600)
+text(lx, 202, "so their sum points to 36°", 26, ACC, 600)
+text(lx, 290, "in the dark all fire a bit less:", 26, BLUE, 600)
+text(lx, 322, "the sum loses most on the", 26, BLUE, 600)
+text(lx, 354, "crowded side and flips to −144°", 26, BLUE, 600)
+text(lx, 440, "the same angle, whatever", 24, MUTED)
+text(lx, 470, "the last heading was", 24, MUTED)
 text(CX, 505, "schematic", 20, MUTED, anchor="middle")
 
 svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" '
