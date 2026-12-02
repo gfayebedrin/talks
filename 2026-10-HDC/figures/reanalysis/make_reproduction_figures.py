@@ -11,7 +11,6 @@ import numpy as np
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-from matplotlib.patches import Rectangle
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PROJ = os.path.expanduser("~/Science/Guillaume/DanionellaHeadDirection")
@@ -62,28 +61,6 @@ def swim():
     save(fig, "swim_run_23.svg")
 
 
-# 2. cross-validation schematic
-def cv_schematic():
-    fig, ax = plt.subplots(figsize=(11, 3.4))
-    ax.set_xlim(-3.2, 5.6); ax.set_ylim(-0.4, 2.6); ax.axis("off")
-    rows = [(1.7, "neurons picked\non all the data", [0, 1, 2, 3, 4]),
-            (0.3, "neurons picked\non the other blocks", [0, 1, 3, 4])]
-    for y, label, picked in rows:
-        ax.text(-0.25, y + 0.35, label, ha="right", va="center", fontsize=17, color=INK)
-        for k in range(5):
-            test = k == 2
-            col = BLUE if test else PURPLE
-            ax.add_patch(Rectangle((k, y), 0.94, 0.7, facecolor=col, alpha=0.85 if (k in picked) else 0.25,
-                                   edgecolor="white", lw=2))
-            if k in picked:
-                ax.text(k + 0.47, y + 0.35, "✓", ha="center", va="center", color="white", fontsize=20)
-        ax.text(2.47, y - 0.17, "decoded", ha="center", va="center", fontsize=14, color=BLUE)
-    ax.text(5.15, 2.05, "error looks small", ha="left", va="center", fontsize=16, color=MUTED)
-    ax.text(5.15, 0.65, "fair error", ha="left", va="center", fontsize=16, color=MUTED)
-    ax.text(2.47, 2.55, "recording cut in 5 blocks (time →)", ha="center", va="center", fontsize=15, color=MUTED)
-    save(fig, "cv_schematic.svg")
-
-
 RECS = ["closed loop,\nno landmark", "closed loop,\nlandmarks", "open loop"]
 
 
@@ -107,7 +84,7 @@ def dots(series, name, size=(10, 5), legend_out=True):
     save(fig, name)
 
 
-# 3, 4. decoder errors (median, cross-validated unless stated)
+# 2. decoder errors (median, cross-validated unless stated)
 def decoder_plots():
     dots([([25, 41, 18], MUTED, True, "neurons picked\non all data"),
           ([62, 83, 51], BLUE, False, "neurons picked on\ntraining data only")], "pv_errors.svg")
@@ -115,7 +92,7 @@ def decoder_plots():
           ([84, 74, 8], RED, False, "Bayesian decoder")], "pv_vs_bayes.svg", size=(7.5, 5.5), legend_out=False)
 
 
-# 5. open loop: the decoder follows the scene only while it is on screen (run_03)
+# 3. open loop: the decoder follows the scene only while it is on screen (run_03)
 def run03_timeline():
     d = np.load(os.path.join(PROJ, "figures/2025-05-28_run_03_decoders.npz"))
     t, h, b = d["time"], wrap_deg(d["heading"]), wrap_deg(d["bayes_map"])
@@ -134,7 +111,7 @@ def run03_timeline():
     save(fig, "run03_timeline.svg")
 
 
-# 6. newest recording: dark blocks with the hidden scene turning (run_04)
+# 4. newest recording: dark blocks with the hidden scene turning (run_04)
 def run04_dark():
     d = np.load(os.path.join(PROJ, "figures/2026-10-09_run_04_dark.npz"))
     t, h, b = d["time"], wrap_deg(d["heading"]), wrap_deg(d["bayes_map"])
@@ -154,17 +131,4 @@ def run04_dark():
 
 
 if __name__ == "__main__":
-    cv_schematic(); decoder_plots(); run03_timeline(); run04_dark(); swim(); rbm_colorbar()
-
-
-# 7. colorbar for hidden_dark_run_04.png (copied from the analysis project's hidden_dark.py:
-#    imshow(..., cmap="RdBu_r", vmin=-2.5, vmax=2.5) of z-scored hidden-unit activity)
-def rbm_colorbar():
-    fig = plt.figure(figsize=(1.0, 3.2))
-    ax = fig.add_axes([0.05, 0.05, 0.22, 0.9])
-    norm = matplotlib.colors.Normalize(-2.5, 2.5)
-    cb = fig.colorbar(matplotlib.cm.ScalarMappable(norm=norm, cmap="RdBu_r"), cax=ax, ticks=[-2, 0, 2])
-    cb.outline.set_visible(False)
-    ax.tick_params(labelsize=15)
-    cb.set_label("activity\n(z-score)", fontsize=15)
-    save(fig, "rbm_colorbar.svg")
+    decoder_plots(); run03_timeline(); run04_dark(); swim()
